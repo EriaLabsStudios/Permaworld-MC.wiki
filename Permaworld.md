@@ -38,6 +38,7 @@
 | client | No Telemetry | https://www.curseforge.com/minecraft/mc-mods/no-telemetry |
 | client | Resourcify | https://modrinth.com/mod/resourcify |
 | client | Polytone | https://modrinth.com/mod/polytone |
+| client | Remove Reloading Screen | https://modrinth.com/mod/rrls |
 | client/server | Modern fix | https://modrinth.com/mod/modernfix |
 | client/server | Spark | https://modrinth.com/mod/spark |
 | client/server | Distant Horizons | https://modrinth.com/mod/distanthorizons |
