@@ -25,42 +25,43 @@
 
 ## Mods
 
-| Side | Mod | Link |
+
+| Mod | Side | Link |
 | -- | -- | -- |
-| client | Sodium | https://modrinth.com/mod/sodium |
-| client | Lithium | https://modrinth.com/mod/lithium |
-| client | Iris | https://modrinth.com/mod/iris |
-| client | modmenu | https://modrinth.com/mod/modmenu |
-| client | Immediately Fast | https://modrinth.com/mod/immediatelyfast |
-| client | Xaero's minimap | https://modrinth.com/mod/xaeros-minimap |
-| client | Xaero's world map | https://modrinth.com/mod/xaeros-world-map |
-| client | EMM | https://modrinth.com/mod/entitytexturefeatures |
-| client | EMM | https://modrinth.com/mod/entity-model-features |
-| client | Zoomify | https://modrinth.com/mod/zoomify |
-| client | Replay | https://modrinth.com/mod/replaymod |
-| client | Contuinity | https://modrinth.com/mod/continuity |
-| client/server | Ferrite Core | https://modrinth.com/mod/ferrite-core |
-| client/server | Jade | https://modrinth.com/mod/jade |
-| client | EMI | https://modrinth.com/mod/emi |
-| client | Emi Loot | https://modrinth.com/mod/emi-loot |
-| client | Emi Enchanting | https://modrinth.com/mod/emi-enchanting |
-| client | Emi Trades | https://modrinth.com/mod/emitrades |
-| client | Emi Ores | https://modrinth.com/mod/emi-ores |
-| client | Emi Professions | https://modrinth.com/mod/emi-professions-(emip) |
-| client | Litematica | https://modrinth.com/mod/litematica |
-| client | Controlling | https://modrinth.com/mod/controlling |
-| client | AppleSkin | https://modrinth.com/mod/appleskin |
-| client | No Telemetry | https://www.curseforge.com/minecraft/mc-mods/no-telemetry |
-| client | Resourcify | https://modrinth.com/mod/resourcify |
-| client | Polytone | https://modrinth.com/mod/polytone |
-| client | Remove Reloading Screen | https://modrinth.com/mod/rrls |
-| client | Visuality | https://modrinth.com/mod/visuality |
-| client/server | Modern fix | https://modrinth.com/mod/modernfix |
-| client/server | Spark | https://modrinth.com/mod/spark |
-| client/server | Distant Horizons | https://modrinth.com/mod/distanthorizons |
-| client/server | Cloth Config | https://modrinth.com/mod/cloth-config |
-| client/server | Sound Physics Remastered | https://modrinth.com/mod/sound-physics-remastered |
-| server | Advanced Backups | https://modrinth.com/mod/advanced-back |
+| Sodium | client  | https://modrinth.com/mod/sodium |
+| Lithium | client  | https://modrinth.com/mod/lithium |
+| Iris | client  | https://modrinth.com/mod/iris |
+| modmenu | client  | https://modrinth.com/mod/modmenu |
+| Immediately Fast | client  | https://modrinth.com/mod/immediatelyfast |
+| Xaero's minimap | client  | https://modrinth.com/mod/xaeros-minimap |
+| Xaero's world map | client  | https://modrinth.com/mod/xaeros-world-map |
+| EMM | client  | https://modrinth.com/mod/entitytexturefeatures |
+| EMM | client  | https://modrinth.com/mod/entity-model-features |
+| Zoomify | client  | https://modrinth.com/mod/zoomify |
+| Replay | client  | https://modrinth.com/mod/replaymod |
+| Contuinity | client  | https://modrinth.com/mod/continuity |
+| Ferrite Core | client/  | https://modrinth.com/mod/ferrite-core |
+| Jade | client/  | https://modrinth.com/mod/jade |
+| EMI | client  | https://modrinth.com/mod/emi |
+| Emi Loot | client  | https://modrinth.com/mod/emi-loot |
+| Emi Enchanting | client  | https://modrinth.com/mod/emi-enchanting |
+| Emi Trades | client  | https://modrinth.com/mod/emitrades |
+| Emi Ores | client  | https://modrinth.com/mod/emi-ores |
+| Emi Professions | client  | https://modrinth.com/mod/emi-professions-(emip) |
+| Litematica | client  | https://modrinth.com/mod/litematica |
+| Controlling | client  | https://modrinth.com/mod/controlling |
+| AppleSkin | client  | https://modrinth.com/mod/appleskin |
+| No Telemetry | client  | https://www.curseforge.com/minecraft/mc-mods/no-telemetry |
+| Resourcify | client  | https://modrinth.com/mod/resourcify |
+| Polytone | client  | https://modrinth.com/mod/polytone |
+| Remove Reloading Screen | client  | https://modrinth.com/mod/rrls |
+| Visuality | client  | https://modrinth.com/mod/visuality |
+| Modern fix | client/  | https://modrinth.com/mod/modernfix |
+| Spark | client/  | https://modrinth.com/mod/spark |
+| Distant Horizons | client/  | https://modrinth.com/mod/distanthorizons |
+| Cloth Config | client/  | https://modrinth.com/mod/cloth-config |
+| Sound Physics Remastered | client/  | https://modrinth.com/mod/sound-physics-remastered |
+| Advanced Backups | server  | https://modrinth.com/mod/advanced-back |
 
 
 ### Condicionales
