@@ -30,10 +30,10 @@
 | -- | -- | -- |
 | Advanced Backups | server  | https://modrinth.com/mod/advanced-back |
 | AppleSkin | client  | https://modrinth.com/mod/appleskin |
-| Cloth Config | client/  | https://modrinth.com/mod/cloth-config |
+| Cloth Config | client/server | https://modrinth.com/mod/cloth-config |
 | Controlling | client  | https://modrinth.com/mod/controlling |
 | Contuinity | client  | https://modrinth.com/mod/continuity |
-| Distant Horizons | client/  | https://modrinth.com/mod/distanthorizons |
+| Distant Horizons | client/server | https://modrinth.com/mod/distanthorizons |
 | EMI | client  | https://modrinth.com/mod/emi |
 | Emi Enchanting | client  | https://modrinth.com/mod/emi-enchanting |
 | Emi Loot | client  | https://modrinth.com/mod/emi-loot |
@@ -42,13 +42,13 @@
 | Emi Trades | client  | https://modrinth.com/mod/emitrades |
 | EMM | client  | https://modrinth.com/mod/entity-model-features |
 | EMM | client  | https://modrinth.com/mod/entitytexturefeatures |
-| Ferrite Core | client/  | https://modrinth.com/mod/ferrite-core |
+| Ferrite Core | client/server | https://modrinth.com/mod/ferrite-core |
 | Immediately Fast | client  | https://modrinth.com/mod/immediatelyfast |
 | Iris | client  | https://modrinth.com/mod/iris |
-| Jade | client/  | https://modrinth.com/mod/jade |
+| Jade | client/server | https://modrinth.com/mod/jade |
 | Litematica | client  | https://modrinth.com/mod/litematica |
 | Lithium | client  | https://modrinth.com/mod/lithium |
-| Modern fix | client/  | https://modrinth.com/mod/modernfix |
+| Modern fix | client/server | https://modrinth.com/mod/modernfix |
 | modmenu | client  | https://modrinth.com/mod/modmenu |
 | No Telemetry | client  | https://www.curseforge.com/minecraft/mc-mods/no-telemetry |
 | Polytone | client  | https://modrinth.com/mod/polytone |
@@ -56,8 +56,8 @@
 | Replay | client  | https://modrinth.com/mod/replaymod |
 | Resourcify | client  | https://modrinth.com/mod/resourcify |
 | Sodium | client  | https://modrinth.com/mod/sodium |
-| Sound Physics Remastered | client/  | https://modrinth.com/mod/sound-physics-remastered |
-| Spark | client/  | https://modrinth.com/mod/spark |
+| Sound Physics Remastered | client/server | https://modrinth.com/mod/sound-physics-remastered |
+| Spark | client/server | https://modrinth.com/mod/spark |
 | Visuality | client  | https://modrinth.com/mod/visuality |
 | Xaero's minimap | client  | https://modrinth.com/mod/xaeros-minimap |
 | Xaero's world map | client  | https://modrinth.com/mod/xaeros-world-map |
