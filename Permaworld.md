@@ -54,6 +54,7 @@
 | client | Resourcify | https://modrinth.com/mod/resourcify |
 | client | Polytone | https://modrinth.com/mod/polytone |
 | client | Remove Reloading Screen | https://modrinth.com/mod/rrls |
+| client | Visuality | https://modrinth.com/mod/visuality |
 | client/server | Modern fix | https://modrinth.com/mod/modernfix |
 | client/server | Spark | https://modrinth.com/mod/spark |
 | client/server | Distant Horizons | https://modrinth.com/mod/distanthorizons |
@@ -67,10 +68,13 @@
 - Si no quieres jugar con shaders [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights)
 
 ### A revisar
-
-- [Chunk Activity Tracker](https://modrinth.com/mod/chunk-activity-tracker)
-- [Voxy](https://modrinth.com/mod/voxy)
-- [Neurina](https://modrinth.com/mod/neruina)
+| Side | Mod | Link |
+| -- | -- | -- |
+| client/server | Motion Capture | https://modrinth.com/mod/motion-capture |
+| client/server | ServerReplay | https://modrinth.com/mod/server-replay |
+| client/server | Chunk Activity Tracker | https://modrinth.com/mod/chunk-activity-tracker | 
+| client/server | Voxy | https://modrinth.com/mod/voxy | 
+| client/server | Neurina | https://modrinth.com/mod/neruina | 
 
 ## Servidor
 
