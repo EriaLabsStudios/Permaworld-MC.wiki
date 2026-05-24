@@ -4,11 +4,20 @@
 
 - Vanilla 100% (no hay mods que modifiquen comportamiento de las mecánicas y el mundo de minecraft)
 - No se permite el grifeo
-- 
+- Podemos elegir semilla
 
 ## Objetivos
 
-- Llegar a las farlands
+- [] Llegar a las farlands
+- [] Tener todos los achievements
+- [] Tener una sala con todos los bloques/items expuestos
+- [] Megaconstrucción de almacenamiento con autosorter
+- [] Crear granjas/automatizaciones bonitas
+- [] Mob switch
+- [] Metro/Renfe para moverse
+- [] Overworld hub
+- [] Nether hub
+- [] End hub
 
 ## Mods
 
