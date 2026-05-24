@@ -18,6 +18,8 @@
 - [] Overworld hub
 - [] Nether hub
 - [] End hub
+- [] Cuaderno de bitácora
+- [] Sala de cartografía
 
 ## Mods
 
