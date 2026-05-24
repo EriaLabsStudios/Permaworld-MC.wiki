@@ -3,6 +3,8 @@
 ## Reglas
 
 - Vanilla 100% (no hay mods que modifiquen comportamiento de las mecánicas y el mundo de minecraft)
+- No se permite el grifeo
+- 
 
 ## Objetivos
 
@@ -51,5 +53,6 @@
 ### A revisar
 
 - [Chunk Activity Tracker](https://modrinth.com/mod/chunk-activity-tracker)
+- [Voxy](https://modrinth.com/mod/voxy)
 
 ## 
