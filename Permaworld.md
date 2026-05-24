@@ -71,4 +71,7 @@
 - [Chunk Activity Tracker](https://modrinth.com/mod/chunk-activity-tracker)
 - [Voxy](https://modrinth.com/mod/voxy)
 
-## 
+## Servidor
+
+- Usar GraalVM
+- 
