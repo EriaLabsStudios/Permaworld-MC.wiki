@@ -36,11 +36,13 @@
 | client | No Telemetry | https://www.curseforge.com/minecraft/mc-mods/no-telemetry |
 | client | Resourcify | https://modrinth.com/mod/resourcify |
 | client | Polytone | https://modrinth.com/mod/polytone |
+| client/server | Modern fix | https://modrinth.com/mod/modernfix |
 | client/server | Spark | https://modrinth.com/mod/spark |
 | client/server | Distant Horizons | https://modrinth.com/mod/distanthorizons |
 | client/server | Cloth Config | https://modrinth.com/mod/cloth-config |
 | client/server | Sound Physics Remastered | https://modrinth.com/mod/sound-physics-remastered |
 | server | Advanced Backups | https://modrinth.com/mod/advanced-back |
+
 
 ### Condicionales
 
