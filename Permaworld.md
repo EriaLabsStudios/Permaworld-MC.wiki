@@ -8,37 +8,39 @@
 
 ## Mods
 
-- [client] [Sodium](https://modrinth.com/mod/sodium)
-- [client] [Lithium](https://modrinth.com/mod/lithium)
-- [client] [Iris](https://modrinth.com/mod/iris)
-- [client] [modmenu](https://modrinth.com/mod/modmenu)
-- [client] [Immediately Fast](https://modrinth.com/mod/immediatelyfast)
-- [client] [Xaero's minimap](https://modrinth.com/mod/xaeros-minimap)
-- [client] [Xaero's world map](https://modrinth.com/mod/xaeros-world-map)
-- [client] [EMM](https://modrinth.com/mod/entitytexturefeatures)
-- [client] [EMM](https://modrinth.com/mod/entity-model-features)
-- [client] [Zoomify](https://modrinth.com/mod/zoomify)
-- [client] [Replay](https://modrinth.com/mod/replaymod)
-- [client] [Contuinity](https://modrinth.com/mod/continuity)
-- [client/server] [Ferrite Core](https://modrinth.com/mod/ferrite-core)
-- [client/server] [Jade](https://modrinth.com/mod/jade)
-- [client] [EMI](https://modrinth.com/mod/emi)
-- [client] [Emi Loot](https://modrinth.com/mod/emi-loot)
-- [client] [Emi Enchanting](https://modrinth.com/mod/emi-enchanting)
-- [client] [Emi Trades](https://modrinth.com/mod/emitrades)
-- [client] [Emi Ores](https://modrinth.com/mod/emi-ores)
-- [client] [Emi Professions](https://modrinth.com/mod/emi-professions-(emip))
-- [client] [Litematica](https://modrinth.com/mod/litematica)
-- [client] [Controlling](https://modrinth.com/mod/controlling)
-- [client] [AppleSkin](https://modrinth.com/mod/appleskin)
-- [client] [No Telemetry](https://www.curseforge.com/minecraft/mc-mods/no-telemetry)
-- [client] [Resourcify](https://modrinth.com/mod/resourcify)
-- [client] [Polytone](https://modrinth.com/mod/polytone)
-- [client/server] [Spark](https://modrinth.com/mod/spark)
-- [client/server] [Distant Horizons](https://modrinth.com/mod/distanthorizons)
-- [client/server] [Cloth Config](https://modrinth.com/mod/cloth-config)
-- [client/server] [Sound Physics Remastered](https://modrinth.com/mod/sound-physics-remastered)
-- [server] [Advanced Backups](https://modrinth.com/mod/advanced-backups)
+Side | Mod | Link
+-- | -- | --
+client | Sodium | https://modrinth.com/mod/sodium
+client | Lithium | https://modrinth.com/mod/lithium
+client | Iris | https://modrinth.com/mod/iris
+client | modmenu | https://modrinth.com/mod/modmenu
+client | Immediately Fast | https://modrinth.com/mod/immediatelyfast
+client | Xaero's minimap | https://modrinth.com/mod/xaeros-minimap
+client | Xaero's world map | https://modrinth.com/mod/xaeros-world-map
+client | EMM | https://modrinth.com/mod/entitytexturefeatures
+client | EMM | https://modrinth.com/mod/entity-model-features
+client | Zoomify | https://modrinth.com/mod/zoomify
+client | Replay | https://modrinth.com/mod/replaymod
+client | Contuinity | https://modrinth.com/mod/continuity
+client/server | Ferrite Core | https://modrinth.com/mod/ferrite-core
+client/server | Jade | https://modrinth.com/mod/jade
+client | EMI | https://modrinth.com/mod/emi
+client | Emi Loot | https://modrinth.com/mod/emi-loot
+client | Emi Enchanting | https://modrinth.com/mod/emi-enchanting
+client | Emi Trades | https://modrinth.com/mod/emitrades
+client | Emi Ores | https://modrinth.com/mod/emi-ores
+client | Emi Professions | https://modrinth.com/mod/emi-professions-(emip)
+client | Litematica | https://modrinth.com/mod/litematica
+client | Controlling | https://modrinth.com/mod/controlling
+client | AppleSkin | https://modrinth.com/mod/appleskin
+client | No Telemetry | https://www.curseforge.com/minecraft/mc-mods/no-telemetry
+client | Resourcify | https://modrinth.com/mod/resourcify
+client | Polytone | https://modrinth.com/mod/polytone
+client/server | Spark | https://modrinth.com/mod/spark
+client/server | Distant Horizons | https://modrinth.com/mod/distanthorizons
+client/server | Cloth Config | https://modrinth.com/mod/cloth-config
+client/server | Sound Physics Remastered | https://modrinth.com/mod/sound-physics-remastered
+server | Advanced Backups | https://modrinth.com/mod/advanced-back
 
 ### Condicionales
 
