@@ -21,6 +21,7 @@
 - [] End hub
 - [] Cuaderno de bitácora
 - [] Sala de cartografía
+- [] Sala de estatuas gigantes de quienes jugaron
 
 ## Mods
 
