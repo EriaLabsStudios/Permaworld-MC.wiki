@@ -8,6 +8,8 @@
 
 ## Objetivos
 
+- Llegar a las farlands
+
 ## Mods
 
 | Side | Mod | Link |
