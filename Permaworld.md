@@ -30,7 +30,8 @@
 | -- | -- | -- | -- |
 | Advanced Backups         | server         | no  | https://modrinth.com/mod/advanced-back                    |
 | AppleSkin                | client         | yes | https://modrinth.com/mod/appleskin                        |
-| Cloth Config             | client/server  | yes | https://modrinth.com/mod/cloth-config                     |
+| BetterF3                 | client         | no  | https://modrinth.com/mod/zoomify                          |
+| Cloth Config             | client/server  | yes | https://modrinth.com/mod/Better-F3                        |
 | Controlling              | client         | yes | https://modrinth.com/mod/controlling                      |
 | Continuinty              | client         | no  | https://modrinth.com/mod/continuity                       |
 | Distant Horizons         | client/server  | yes | https://modrinth.com/mod/distanthorizons                  |
@@ -56,13 +57,19 @@
 | Remove Reloading Screen  | client         | yes | https://modrinth.com/mod/rrls                             |
 | Replay                   | client         | yes | https://modrinth.com/mod/replaymod                        |
 | Resourcify               | client         | yes | https://modrinth.com/mod/resourcify                       |
+| SeeU                     | client/server  | yes | https://modrinth.com/mod/seeU                             |
 | Sodium                   | client         | yes | https://modrinth.com/mod/sodium                           |
 | Sound Physics Remastered | client/server  | yes | https://modrinth.com/mod/sound-physics-remastered         |
 | Spark                    | client/server  | yes | https://modrinth.com/mod/spark                            |
 | Visuality                | client         | yes | https://modrinth.com/mod/visuality                        |
+| what-are-they-up-to      | client         | no | https://modrinth.com/mod/what-are-they-up-to               |
 | Xaero's minimap          | client         | yes | https://modrinth.com/mod/xaeros-minimap                   |
 | Xaero's world map        | client         | yes | https://modrinth.com/mod/xaeros-world-map                 |
 | Zoomify                  | client         | yes | https://modrinth.com/mod/zoomify                          |
+
+
+
+
 
 
 ### Condicionales
@@ -77,8 +84,9 @@
 | client/server | Chunk Activity Tracker | https://modrinth.com/mod/chunk-activity-tracker | 
 | client/server | Voxy | https://modrinth.com/mod/voxy | 
 | client/server | Neurina | https://modrinth.com/mod/neruina | 
-
+| client/server | Concurrent Chunk Management Engine| https://modrinth.com/mod/c2me-fabric | 
 ## Servidor
 
 - Usar GraalVM
-- 
+- Usar Crafty
+- Usar Flags Aikar (O alguna optimizada para Java 25)
