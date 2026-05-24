@@ -26,42 +26,43 @@
 ## Mods
 
 
-| Mod | Side | Link |
-| -- | -- | -- |
-| Advanced Backups | server  | https://modrinth.com/mod/advanced-back |
-| AppleSkin | client  | https://modrinth.com/mod/appleskin |
-| Cloth Config | client/server | https://modrinth.com/mod/cloth-config |
-| Controlling | client  | https://modrinth.com/mod/controlling |
-| Contuinity | client  | https://modrinth.com/mod/continuity |
-| Distant Horizons | client/server | https://modrinth.com/mod/distanthorizons |
-| EMI | client  | https://modrinth.com/mod/emi |
-| Emi Enchanting | client  | https://modrinth.com/mod/emi-enchanting |
-| Emi Loot | client  | https://modrinth.com/mod/emi-loot |
-| Emi Ores | client  | https://modrinth.com/mod/emi-ores |
-| Emi Professions | client  | https://modrinth.com/mod/emi-professions-(emip) |
-| Emi Trades | client  | https://modrinth.com/mod/emitrades |
-| EMM | client  | https://modrinth.com/mod/entity-model-features |
-| EMM | client  | https://modrinth.com/mod/entitytexturefeatures |
-| Ferrite Core | client/server | https://modrinth.com/mod/ferrite-core |
-| Immediately Fast | client  | https://modrinth.com/mod/immediatelyfast |
-| Iris | client  | https://modrinth.com/mod/iris |
-| Jade | client/server | https://modrinth.com/mod/jade |
-| Litematica | client  | https://modrinth.com/mod/litematica |
-| Lithium | client  | https://modrinth.com/mod/lithium |
-| Modern fix | client/server | https://modrinth.com/mod/modernfix |
-| modmenu | client  | https://modrinth.com/mod/modmenu |
-| No Telemetry | client  | https://www.curseforge.com/minecraft/mc-mods/no-telemetry |
-| Polytone | client  | https://modrinth.com/mod/polytone |
-| Remove Reloading Screen | client  | https://modrinth.com/mod/rrls |
-| Replay | client  | https://modrinth.com/mod/replaymod |
-| Resourcify | client  | https://modrinth.com/mod/resourcify |
-| Sodium | client  | https://modrinth.com/mod/sodium |
-| Sound Physics Remastered | client/server | https://modrinth.com/mod/sound-physics-remastered |
-| Spark | client/server | https://modrinth.com/mod/spark |
-| Visuality | client  | https://modrinth.com/mod/visuality |
-| Xaero's minimap | client  | https://modrinth.com/mod/xaeros-minimap |
-| Xaero's world map | client  | https://modrinth.com/mod/xaeros-world-map |
-| Zoomify | client  | https://modrinth.com/mod/zoomify |
+| Mod | Side | In pack | Link |
+| -- | -- | -- | -- |
+| Advanced Backups         | server         | no  | https://modrinth.com/mod/advanced-back                    |
+| AppleSkin                | client         | yes | https://modrinth.com/mod/appleskin                        |
+| Cloth Config             | client/server  | yes | https://modrinth.com/mod/cloth-config                     |
+| Controlling              | client         | yes | https://modrinth.com/mod/controlling                      |
+| Continuinty              | client         | no  | https://modrinth.com/mod/continuity                       |
+| Distant Horizons         | client/server  | yes | https://modrinth.com/mod/distanthorizons                  |
+| EMI                      | client         | no  | https://modrinth.com/mod/emi                              |
+| Emi Enchanting           | client         | no  | https://modrinth.com/mod/emi-enchanting                   |
+| Emi Loot                 | client         | no  | https://modrinth.com/mod/emi-loot                         |
+| Emi Ores                 | client         | no  | https://modrinth.com/mod/emi-ores                         |
+| Emi Professions          | client         | no  | https://modrinth.com/mod/emi-professions-(emip)           |
+| Emi Trades               | client         | no  | https://modrinth.com/mod/emitrades                        |
+| EMM                      | client         | yes | https://modrinth.com/mod/entity-model-features            |
+| EMM                      | client         | yes | https://modrinth.com/mod/entitytexturefeatures            |
+| Fabric API               | client/server  | yes | https://modrinth.com/mod/fabric-api                       |
+| Ferrite Core             | client/server  | yes | https://modrinth.com/mod/ferrite-core                     |
+| Immediately Fast         | client         | yes | https://modrinth.com/mod/immediatelyfast                  |
+| Iris                     | client         | yes | https://modrinth.com/mod/iris                             |
+| Jade                     | client/server  | yes | https://modrinth.com/mod/jade                             |
+| Litematica               | client         | yes | https://modrinth.com/mod/litematica                       |
+| Lithium                  | client         | yes | https://modrinth.com/mod/lithium                          |
+| Modern fix               | client/server  | no  | https://modrinth.com/mod/modernfix                        |
+| modmenu                  | client         | yes | https://modrinth.com/mod/modmenu                          |
+| No Telemetry             | client         | yes | https://www.curseforge.com/minecraft/mc-mods/no-telemetry |
+| Polytone                 | client         | no  | https://modrinth.com/mod/polytone                         |
+| Remove Reloading Screen  | client         | yes | https://modrinth.com/mod/rrls                             |
+| Replay                   | client         | yes | https://modrinth.com/mod/replaymod                        |
+| Resourcify               | client         | yes | https://modrinth.com/mod/resourcify                       |
+| Sodium                   | client         | yes | https://modrinth.com/mod/sodium                           |
+| Sound Physics Remastered | client/server  | yes | https://modrinth.com/mod/sound-physics-remastered         |
+| Spark                    | client/server  | yes | https://modrinth.com/mod/spark                            |
+| Visuality                | client         | yes | https://modrinth.com/mod/visuality                        |
+| Xaero's minimap          | client         | yes | https://modrinth.com/mod/xaeros-minimap                   |
+| Xaero's world map        | client         | yes | https://modrinth.com/mod/xaeros-world-map                 |
+| Zoomify                  | client         | yes | https://modrinth.com/mod/zoomify                          |
 
 
 ### Condicionales
