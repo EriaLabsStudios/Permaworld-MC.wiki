@@ -38,12 +38,6 @@
 | Continuinty              | client         | no  | https://modrinth.com/mod/continuity                       |
 | Distant Horizons         | client/server  | yes | https://modrinth.com/mod/distanthorizons                  |
 | Entity Culling           | client         | no  | https://modrinth.com/mod/emi                              |
-| EMI                      | client         | no  | https://modrinth.com/mod/emi                              |
-| Emi Enchanting           | client         | no  | https://modrinth.com/mod/emi-enchanting                   |
-| Emi Loot                 | client         | no  | https://modrinth.com/mod/emi-loot                         |
-| Emi Ores                 | client         | no  | https://modrinth.com/mod/emi-ores                         |
-| Emi Professions          | client         | no  | https://modrinth.com/mod/emi-professions-(emip)           |
-| Emi Trades               | client         | no  | https://modrinth.com/mod/emitrades                        |
 | EMT                      | client         | yes | https://modrinth.com/mod/entity-model-features            |
 | ETF                      | client         | yes | https://modrinth.com/mod/entitytexturefeatures            |
 | EMS                      | client         | yes | https://modrinth.com/mod/entitysoundFeatures              |
@@ -57,7 +51,7 @@
 | Modern fix               | client         | no  | https://modrinth.com/mod/modernfix                        |
 | modmenu                  | client         | yes | https://modrinth.com/mod/modmenu                          |
 | No Telemetry             | client         | yes | https://www.curseforge.com/minecraft/mc-mods/no-telemetry |
-| Polytone                 | client         | no  | https://modrinth.com/mod/polytone                         |
+| Punchy                   | client         | no  | |
 | Remove Reloading Screen  | client         | yes | https://modrinth.com/mod/rrls                             |
 | Replay                   | client         | yes | https://modrinth.com/mod/replaymod                        |
 | Resourcify               | client         | yes | https://modrinth.com/mod/resourcify                       |
@@ -66,13 +60,17 @@
 | Sound Physics Remastered | client/server  | yes | https://modrinth.com/mod/sound-physics-remastered         |
 | Spark                    | client/server  | yes | https://modrinth.com/mod/spark                            |
 | Visuality                | client         | yes | https://modrinth.com/mod/visuality                        |
-| what-are-they-up-to      | client         | no | https://modrinth.com/mod/what-are-they-up-to               |
 | Xaero's minimap          | client         | yes | https://modrinth.com/mod/xaeros-minimap                   |
 | Xaero's world map        | client         | yes | https://modrinth.com/mod/xaeros-world-map                 |
 | Zoomify                  | client         | yes | https://modrinth.com/mod/zoomify                          |
 
 
+### For debbuging
 
+- Debugify
+- Tag tooltips
+- Debug Utils
+- Chunk Debug
 
 
 
@@ -89,6 +87,17 @@
 | client/server | Voxy | https://modrinth.com/mod/voxy | 
 | client/server | Neurina | https://modrinth.com/mod/neruina | 
 | client/server | Concurrent Chunk Management Engine| https://modrinth.com/mod/c2me-fabric | 
+
+### Outdated
+| what-are-they-up-to      | client         | no | https://modrinth.com/mod/what-are-they-up-to               |
+| EMI                      | client         | no  | https://modrinth.com/mod/emi                              |
+| Emi Enchanting           | client         | no  | https://modrinth.com/mod/emi-enchanting                   |
+| Emi Loot                 | client         | no  | https://modrinth.com/mod/emi-loot                         |
+| Emi Ores                 | client         | no  | https://modrinth.com/mod/emi-ores                         |
+| Emi Professions          | client         | no  | https://modrinth.com/mod/emi-professions-(emip)           |
+| Emi Trades               | client         | no  | https://modrinth.com/mod/emitrades                        |
+| Polytone                 | client         | no  | https://modrinth.com/mod/polytone                         |
+
 ## Servidor
 
 - Usar GraalVM
