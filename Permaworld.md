@@ -37,6 +37,7 @@
 | Controlling              | client         | yes | https://modrinth.com/mod/controlling                      |
 | Continuinty              | client         | no  | https://modrinth.com/mod/continuity                       |
 | Distant Horizons         | client/server  | yes | https://modrinth.com/mod/distanthorizons                  |
+| Entity Culling           | client         | no  | https://modrinth.com/mod/emi                              |
 | EMI                      | client         | no  | https://modrinth.com/mod/emi                              |
 | Emi Enchanting           | client         | no  | https://modrinth.com/mod/emi-enchanting                   |
 | Emi Loot                 | client         | no  | https://modrinth.com/mod/emi-loot                         |
