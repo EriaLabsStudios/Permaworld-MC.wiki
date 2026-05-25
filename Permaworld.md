@@ -44,8 +44,9 @@
 | Emi Ores                 | client         | no  | https://modrinth.com/mod/emi-ores                         |
 | Emi Professions          | client         | no  | https://modrinth.com/mod/emi-professions-(emip)           |
 | Emi Trades               | client         | no  | https://modrinth.com/mod/emitrades                        |
-| EMM                      | client         | yes | https://modrinth.com/mod/entity-model-features            |
-| EMM                      | client         | yes | https://modrinth.com/mod/entitytexturefeatures            |
+| EMT                      | client         | yes | https://modrinth.com/mod/entity-model-features            |
+| ETF                     | client         | yes | https://modrinth.com/mod/entitytexturefeatures            |
+| EMS                      | client         | yes | https://modrinth.com/mod/entitysoundFeatures              |
 | Fabric API               | client/server  | yes | https://modrinth.com/mod/fabric-api                       |
 | Ferrite Core             | client/server  | yes | https://modrinth.com/mod/ferrite-core                     |
 | Immediately Fast         | client         | yes | https://modrinth.com/mod/immediatelyfast                  |
