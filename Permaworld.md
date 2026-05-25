@@ -45,7 +45,7 @@
 | Emi Professions          | client         | no  | https://modrinth.com/mod/emi-professions-(emip)           |
 | Emi Trades               | client         | no  | https://modrinth.com/mod/emitrades                        |
 | EMT                      | client         | yes | https://modrinth.com/mod/entity-model-features            |
-| ETF                     | client         | yes | https://modrinth.com/mod/entitytexturefeatures            |
+| ETF                      | client         | yes | https://modrinth.com/mod/entitytexturefeatures            |
 | EMS                      | client         | yes | https://modrinth.com/mod/entitysoundFeatures              |
 | Fabric API               | client/server  | yes | https://modrinth.com/mod/fabric-api                       |
 | Ferrite Core             | client/server  | yes | https://modrinth.com/mod/ferrite-core                     |
@@ -54,7 +54,7 @@
 | Jade                     | client/server  | yes | https://modrinth.com/mod/jade                             |
 | Litematica               | client         | yes | https://modrinth.com/mod/litematica                       |
 | Lithium                  | client         | yes | https://modrinth.com/mod/lithium                          |
-| Modern fix               | client/server  | no  | https://modrinth.com/mod/modernfix                        |
+| Modern fix               | client         | no  | https://modrinth.com/mod/modernfix                        |
 | modmenu                  | client         | yes | https://modrinth.com/mod/modmenu                          |
 | No Telemetry             | client         | yes | https://www.curseforge.com/minecraft/mc-mods/no-telemetry |
 | Polytone                 | client         | no  | https://modrinth.com/mod/polytone                         |
