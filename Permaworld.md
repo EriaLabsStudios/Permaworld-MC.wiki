@@ -24,6 +24,7 @@
 - [] Sala de estatuas gigantes de quienes jugaron
 - [] Museo / Zoo
 - [] Jardin Botanico
+- [] Granja de farmeo de la dragona
 
 ## Mods
 
