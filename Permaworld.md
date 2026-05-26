@@ -107,3 +107,6 @@ Shulkerbox tooltip
 - Usar GraalVM
 - Usar Crafty
 - Usar Flags Aikar (O alguna optimizada para Java 25)
+
+## ResourcePacks
+- clear glass by nikinok
