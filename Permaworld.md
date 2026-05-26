@@ -1,11 +1,5 @@
 # Permaworld
 
-## Reglas
-- Vanilla 100% (no hay mods que modifiquen comportamiento de las mecánicas y el mundo de minecraft)
-- No se permite el grifeo
-- Podemos elegir semilla
-- Cuando se produzca un evento relevante se debe poner un cartel con la fecha
-
 ## Objetivos
 - [] Llegar a las farlands
 - [] Tener todos los achievements
