@@ -5,6 +5,10 @@
 Hay que descargarse el [WireGuard](https://www.wireguard.com/install/), luego solo debes pedir el fichero de configuración, para ello hablar con @dotdaiya.
 
 Una vez tengas el fichero que será tal que así: `Minecraft-User.conf`, solo debes meterlo en la opción de **Agregar túnel** y arrastralo.
+
+## Paquete de mods
+
+
 ## ¿Cómo hacer que todo mi tráfico no vaya por la VPN?
 
 ⚠️ POR DEFECTO YA ESTÁ CONFIGURADO PARA QUE EL TRÁFICO QUE VAYA POR LA VPN SEA SOLO EL DE MINECRAFT ⚠️
@@ -22,8 +26,3 @@ AllowedIPs = 192.168.20.140/32
 Endpoint = XXX.XXX.XXX.XXX:XXX
 PersistentKeepalive = 25
 ```
-
-## Paquete de mods
-
-
-
