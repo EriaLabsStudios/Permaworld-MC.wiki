@@ -1,14 +1,12 @@
 # Permaworld
 
 ## Reglas
-
 - Vanilla 100% (no hay mods que modifiquen comportamiento de las mecánicas y el mundo de minecraft)
 - No se permite el grifeo
 - Podemos elegir semilla
 - Cuando se produzca un evento relevante se debe poner un cartel con la fecha
 
 ## Objetivos
-
 - [] Llegar a las farlands
 - [] Tener todos los achievements
 - [] Tener una sala con todos los bloques/items expuestos
@@ -27,8 +25,6 @@
 - [] Granja de farmeo de la dragona
 
 ## Mods
-
-
 | Mod | Side | In pack | Link |
 | -- | -- | -- | -- |
 | Advanced Backups         | server         | no  | https://modrinth.com/mod/advanced-back                    |
@@ -67,7 +63,6 @@
 
 
 ### For debbuging
-
 - Debugify
 - Tag tooltips
 - Debug Utils
@@ -76,7 +71,6 @@
 
 
 ### Condicionales
-
 - Si no quieres jugar con shaders [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights)
 
 ### A revisar
@@ -88,8 +82,7 @@
 | client/server | Voxy | https://modrinth.com/mod/voxy | 
 | client/server | Neurina | https://modrinth.com/mod/neruina | 
 | client/server | Concurrent Chunk Management Engine| https://modrinth.com/mod/c2me-fabric | 
-| Client |  Cosy Critters |
-https://modrinth.com/mod/noisiumforked
+| Client |  Cosy Critters | https://modrinth.com/mod/noisiumforked
 Shulkerbox tooltip
 
 ### Outdated
@@ -103,10 +96,13 @@ Shulkerbox tooltip
 | Polytone                 | client         | no  | https://modrinth.com/mod/polytone                         |
 
 ## Servidor
-
-- Usar GraalVM
-- Usar Crafty
-- Usar Flags Aikar (O alguna optimizada para Java 25)
+- ✅Usar GraalVM
+- ✅Usar Crafty
+- ✅Usar Flags Aikar (O alguna optimizada para Java 25) / `java -Xms4G -Xmx8G -XX:+UseZGC -XX:+AlwaysPreTouch -XX:+DisableExplicitGC -XX:+PerfDisableSharedMem -Xlog:gc*:logs/gc.log:time,uptime:filecount=5,filesize=1M -jar fabric.jar nogui`
+- Utilizar Dual Channel 3200MT/s
+- ✅Mover todo a /srv
+  - Montar RAID0 (optional)
+- Nuevo SSD para el servidor
 
 ## ResourcePacks
 - clear glass by nikinok
