@@ -89,6 +89,7 @@
 | client/server | Neurina | https://modrinth.com/mod/neruina | 
 | client/server | Concurrent Chunk Management Engine| https://modrinth.com/mod/c2me-fabric | 
 | Client |  Cosy Critters |
+https://modrinth.com/mod/noisiumforked
 
 ### Outdated
 | what-are-they-up-to      | client         | no | https://modrinth.com/mod/what-are-they-up-to               |
