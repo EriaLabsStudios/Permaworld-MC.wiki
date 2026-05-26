@@ -1,5 +1,15 @@
 # Permaworld MC
 
+PermaworldMC es un servidor Minecraft (Java Version) Vanilla permanente. La idea es tener un servidor el cual persista en los albores del tiempo.
+
+## Reglas
+
+- Vanilla 100% (no hay mods que modifiquen comportamiento de las mecánicas y el mundo de minecraft)
+- No se permite grifear edificaciones/proyectos.
+- Habrá espacios comunitarios donde no se podrá construir.
+- Se puede hacer de todo, siempre y cuando no se usen cheats ni mods que modifiquen comportamiento de la experiencia Vanilla Minecraft.
+  - Cualquier mod que no esté en la lista debe ser comentado para ver si se permite su uso.
+
 ## ¿Cómo conectarse?
 
 Hay que descargarse el [WireGuard](https://www.wireguard.com/install/), luego solo debes pedir el fichero de configuración, para ello hablar con @dotdaiya.
