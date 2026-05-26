@@ -90,6 +90,7 @@
 | client/server | Concurrent Chunk Management Engine| https://modrinth.com/mod/c2me-fabric | 
 | Client |  Cosy Critters |
 https://modrinth.com/mod/noisiumforked
+Shulkerbox tooltip
 
 ### Outdated
 | what-are-they-up-to      | client         | no | https://modrinth.com/mod/what-are-they-up-to               |
