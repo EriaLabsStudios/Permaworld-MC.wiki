@@ -16,7 +16,7 @@ Hay que descargarse el [WireGuard](https://www.wireguard.com/install/), luego so
 
 Una vez tengas el fichero que será tal que así: `Minecraft-User.conf`, solo debes meterlo en la opción de **Agregar túnel** y arrástralo.
 
-Una vez ya dentro de Minecraft solo hay que conectarse al servidor: labserver.server.
+Una vez ya dentro de Minecraft solo hay que conectarse al servidor: **labserver.server**.
 
 ## ¿Cómo juego CON MODS y SIN MODS?
 
@@ -32,11 +32,18 @@ Desde el GDLauncher creamos una nueva instancia en el botón de `Crear nueva ins
 - Minecraft Version: Vanilla 26.3
 - Modloader: Fabric 0.19.5
 
-Una vez creada, la arrancamos en el botón de play en la instancia para descargue todo lo necesario. Una vez termine y arranque minecraft ya puedes jugar al servidor SIN MODS. 
+Una vez creada, la arrancamos en el botón de play en la instancia para descargue todo lo necesario. Una vez termine y arranque minecraft ya puedes jugar al servidor SIN MODS. Recuerda, dirección **labserver.server**.
 
 Para descargar los mods solo tienes que conectarte a la VPN y en [este enlace se descarga](http://192.168.20.140:8000/mods.zip). Descomprimimos la carpeta en una carpeta con el mismo nombre `mods`.
 
-Para instalar los mods debes cerrar minecraft, y desde el GDLauncher en la instancia creada con click derecho buscamos la opción de `More Options > Open Folder`. Ahora entramos en `Instance` y ahí debemos meter la carpeta `mods` que descomprimimos antes.
+Para instalar los mods debes cerrar Minecraft, y desde el GDLauncher en la instancia creada con click derecho buscamos la opción de `More Options > Open Folder`. Ahora entramos en `Instance` y ahí debemos meter la carpeta `mods` que descomprimimos antes. Ahora ya podemos lanzar la instancia con mods.
+
+## ¿Por qué me va tan lento Minecraft con Mods?
+
+Tal vez necesite asignar más RAM en la instancia de GDLauncher. Para ello en la instancia con click derecho buscamos `Settings` y dentro de las settings la opción `Instance Java Memory` y asignamos según cuanta RAM tengamos:
+
+- **Mínimo recomendado sin mods 4GB**.
+- **Mínimo recomendado con mods 8GB**.
 
 ## ¿Cómo hacer que todo mi tráfico no vaya por la VPN?
 
