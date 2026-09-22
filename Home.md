@@ -14,16 +14,11 @@ PermaworldMC es un servidor Minecraft (Java Version) Vanilla permanente. La idea
 
 Hay que descargarse el [WireGuard](https://www.wireguard.com/install/), luego solo debes pedir el fichero de configuración, para ello hablar con @dotdaiya.
 
-Una vez tengas el fichero que será tal que así: `Minecraft-User.conf`, solo debes meterlo en la opción de **Agregar túnel** y arrastralo.
+Una vez tengas el fichero que será tal que así: `Minecraft-User.conf`, solo debes meterlo en la opción de **Agregar túnel** y arrástralo.
 
-La recomendación es usar [GDLauncher](https://gdlauncher.com/), viene todo integrado y el pack de mods estará disponible en esa plataforma (con sus consecuentes actualizaciones).
+Una vez ya dentro de Minecraft solo hay que conectarse al servidor: labserver.server.
 
-TODO: pasos para importar el paquete de mods
-
-Una vez ya dentro de Minecraft solo hay que conectarse al servidor: labserver.server
-
-## ¿Cómo descargo/instalo los mods?
-
+## ¿Cómo juego CON MODS y SIN MODS?
 
 Recomendamos usar [GDLauncher](https://gdlauncher.com/).
 
