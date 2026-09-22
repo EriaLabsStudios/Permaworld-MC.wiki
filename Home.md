@@ -22,7 +22,26 @@ TODO: pasos para importar el paquete de mods
 
 Una vez ya dentro de Minecraft solo hay que conectarse al servidor: labserver.server
 
-## Paquete de mods
+## ¿Cómo descargo/instalo los mods?
+
+
+Recomendamos usar [GDLauncher](https://gdlauncher.com/).
+
+Dos opciones:
+1. Crear tu instancia de Minecraft.
+2. [WIP] Importar GDLPack.
+
+### 1. Instancia GDLauncher
+Desde el GDLauncher creamos una nueva instancia en el botón de <<Crear nueva instancia>> en la sección de <<Instancias>>. Las versiones a indicar son:
+- Nombre: PermaWorld 
+- Minecraft Version: Vanilla 26.3
+- Modloader: Fabric 0.19.5
+
+Una vez creada, la arrancamos en el botón de play en la instancia para descargue todo lo necesario. Una vez termine y arranque minecraft ya puedes jugar al servidor SIN MODS. 
+
+Para descargar los mods solo tienes que conectarte a la VPN y en [este enlace se descarga](http://192.168.20.140:8000/mods.zip). Descomprimimos la carpeta en una carpeta con el mismo nombre `mods`.
+
+Para instalar los mods debes cerrar minecraft, y desde el GDLauncher en la instancia creada con click derecho buscamos la opción de `More Options > Open Folder`. Ahora entramos en `Instance` y ahí debemos meter la carpeta `mods` que descomprimimos antes.
 
 ## ¿Cómo hacer que todo mi tráfico no vaya por la VPN?
 
