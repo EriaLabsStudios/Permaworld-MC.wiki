@@ -27,7 +27,7 @@ Dos opciones:
 2. [WIP] Importar GDLPack.
 
 ### 1. Instancia GDLauncher
-Desde el GDLauncher creamos una nueva instancia en el botón de <<Crear nueva instancia>> en la sección de <<Instancias>>. Las versiones a indicar son:
+Desde el GDLauncher creamos una nueva instancia en el botón de `Crear nueva instancia` en la sección de `Instancias`. Las versiones a indicar son:
 - Nombre: PermaWorld 
 - Minecraft Version: Vanilla 26.3
 - Modloader: Fabric 0.19.5
