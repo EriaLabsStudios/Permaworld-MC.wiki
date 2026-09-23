@@ -14,7 +14,7 @@
 - [] End hub
 - [] Cuaderno de bitácora
 - [] Libreria
-- [] Sala de cartografía
+- [] Sala de cartografía (Poner mapas antes y despues)
 - [] Sala de estatuas gigantes de quienes jugaron
 - [] Museo / Zoo
 - [] Jardin Botanico
