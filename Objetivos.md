@@ -13,6 +13,7 @@
 - [] Nether hub
 - [] End hub
 - [] Cuaderno de bitácora
+- [] Libreria
 - [] Sala de cartografía
 - [] Sala de estatuas gigantes de quienes jugaron
 - [] Museo / Zoo
